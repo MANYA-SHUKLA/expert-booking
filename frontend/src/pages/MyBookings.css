@@ -1,0 +1,218 @@
+.my-bookings {
+  max-width: 640px;
+  margin: 0 auto;
+  animation: fadeIn 0.4s ease;
+}
+
+.bookings-header {
+  margin-bottom: 2rem;
+}
+
+.bookings-title {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.bookings-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.bookings-search {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.search-input-wrap {
+  flex: 1;
+  min-width: 220px;
+  position: relative;
+}
+
+.search-input-wrap .input-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.search-input-wrap .input-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.search-input-wrap input {
+  width: 100%;
+  padding: 0.85rem 1rem 0.85rem 2.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.search-input-wrap input:hover {
+  border-color: rgba(129, 140, 248, 0.4);
+}
+
+.search-input-wrap input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+
+.bookings-error {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem;
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: var(--radius);
+  color: var(--error);
+  margin-bottom: 1rem;
+}
+
+.bookings-error svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.bookings-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem;
+  color: var(--text-muted);
+}
+
+.bookings-loading .loader {
+  margin-bottom: 1rem;
+}
+
+.bookings-empty {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  color: var(--text-muted);
+}
+
+.empty-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1rem;
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.empty-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.booking-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: rgba(28, 28, 36, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.booking-card {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.35s ease;
+}
+
+.booking-card:hover {
+  border-color: rgba(129, 140, 248, 0.55);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.3), 0 0 32px rgba(129, 140, 248, 0.15), 0 0 48px rgba(167, 139, 250, 0.08);
+  transform: translateY(-4px) scale(1.01);
+}
+
+.booking-card-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.booking-expert {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.booking-datetime {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+}
+
+.booking-date {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.booking-time {
+  padding: 0.2rem 0.5rem;
+  background: var(--accent-subtle);
+  color: var(--accent);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.booking-contact {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.booking-status {
+  flex-shrink: 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.status-pending {
+  background: rgba(251, 191, 36, 0.15);
+  color: var(--warning);
+}
+
+.status-confirmed {
+  background: rgba(52, 211, 153, 0.15);
+  color: var(--success);
+}
+
+.status-completed {
+  background: rgba(161, 161, 170, 0.2);
+  color: var(--text-secondary);
+}
+
+.status-cancelled {
+  background: rgba(248, 113, 113, 0.15);
+  color: var(--error);
+}
