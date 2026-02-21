@@ -57,9 +57,8 @@ expert-booking/
 ```bash
 cd backend
 npm install
-cp .env.example .env   # edit if needed
 npm run seed          # seed experts with sample slots
-npm run dev           # start on http://localhost:5000
+npm run dev           # start on http://localhost:5001
 ```
 
 ### Frontend

@@ -1,7 +1,6 @@
 const BASE = `${import.meta.env.VITE_SERVER_ORIGIN || 'http://localhost:5001'}/api`;
 
 export async function getExperts(params = {}) {
-  // Only include defined, non-empty params so we never send "undefined" as a string
   const clean = Object.fromEntries(
     Object.entries(params).filter(([, v]) => v != null && v !== '')
   );
